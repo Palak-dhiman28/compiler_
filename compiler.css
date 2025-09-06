@@ -1,0 +1,106 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e0f7fa;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+#compiler {
+    background-color: #00796b;
+    color: #ffffff;
+    text-align: center;
+    font-size: 40px;
+    padding: 20px;
+    border-radius: 15px;
+    margin: auto;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    margin-top: 20px;
+    width: 80%;
+    max-width: 1200px;
+}
+
+#type {
+    font-size: 1.8em;
+    color: #004d40;
+    margin: 10px 0;
+}
+
+#select {
+    height: 40px;
+    width: 200px;
+    border: 2px solid #00796b;
+    border-radius: 5px;
+    padding: 5px;
+    font-size: 20px;
+    background-color: #ffffff;
+    color: #00796b;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+}
+
+#select:hover {
+    border-color: #004d40;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+#textarea {
+    border: 2px solid #00796b;
+    border-radius: 10px;
+    margin: 20px;
+    padding: 15px;
+    font-size: 25px;
+    width: 80%;
+    max-width: 1200px;
+    min-height: 100px;
+    resize: vertical;
+    overflow-y: auto;
+    background-color: #ffffff;
+    color: #333;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#textarea:hover {
+    border-color: #004d40;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 40);
+}
+
+#output {
+    background-color: #004d40;
+    color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    width: 80%;
+    max-width: 1200px;
+    min-height: 150px;
+    margin-top: 20px;
+    overflow-y: auto;
+    font-size: 28px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#compilebtn {
+    background-color: #00796b;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    height: 50px;
+    width: 120px;
+    font-size: 1.1em;
+    cursor: pointer;
+    margin-top: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+#compilebtn:hover {
+    background-color: #004d40;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 20);
+} 
+
